@@ -556,6 +556,30 @@ body{
   color:var(--or-clair);
 }
 .vide p{margin:0;color:var(--doux)}
+/* Pages légales */
+.contenu-legal{padding:2px 2px 8px}
+.contenu-legal h2{
+  margin:26px 0 8px;
+  font-size:1.05rem;
+  color:var(--or-clair);
+}
+.contenu-legal p,
+.contenu-legal li{
+  color:var(--texte-ordinaire);
+  font-size:1rem;
+  line-height:1.7;
+}
+.contenu-legal p{margin:0 0 12px}
+.contenu-legal ul{margin:0 0 14px;padding-left:22px}
+.contenu-legal li{margin-bottom:6px}
+.contenu-legal a{
+  color:var(--or-clair);
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+.contenu-legal a:hover{color:var(--or)}
+.lien-retour{margin:0 0 18px;font-size:.9rem}
+.lien-retour a{font-weight:700;text-decoration:none}
 footer{
   margin-top:20px;
   padding-top:16px;
@@ -947,6 +971,8 @@ footer a:hover{color:var(--or)}
   .versions{margin-top:6px}
   .intro-haut{flex-direction:column;gap:10px}
   .intro-titres{flex:1 1 auto}
+  .contenu-legal h2{font-size:1rem;margin-top:22px}
+  .contenu-legal p,.contenu-legal li{font-size:.94rem;line-height:1.65}
   .bouton-theme{min-height:44px;align-self:flex-start}
   .bouton-taille{min-width:44px;min-height:44px}
   .reprise{flex-basis:auto;width:100%}
