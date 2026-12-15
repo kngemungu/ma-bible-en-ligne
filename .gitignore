@@ -1,6 +1,12 @@
 # Autres projets présents dans le dossier (à versionner séparément)
 /billeterie/
 /plateforme-revision/
+/archives/
+/ma-marque/
+
+# Secrets — ne jamais commiter de variable d'environnement
+.env*
+!.env.example
 
 # Fichiers Python générés
 __pycache__/

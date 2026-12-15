@@ -1,0 +1,5 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'sha256-V34dDzZ6g453XjG5QSKSMgypEWF34FmNRsIluEDSfnk=' 'sha256-EFQ2S7P5lsVol0Mfdq79JXHRyeLMdwIhhckeqNci9IE='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; worker-src 'self'
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
